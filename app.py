@@ -841,6 +841,7 @@ with tab_model:
         - Uses the same trained model to ensure internal consistency`
 
         **HANDLING OF MISSING VALUES (NaN Imputation)** 
+        
         Missing values were handled using feature-appropriate imputation strategies. Continuous variables were imputed using training-set medians, while categorical variables were imputed using the most frequent category. All imputation parameters were learned exclusively from the training data to prevent information leakage. These transparent methods were chosen to balance clinical realism, reproducibility, and interpretability.
         """
     )
